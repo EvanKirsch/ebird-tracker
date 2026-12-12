@@ -1,0 +1,2384 @@
+{
+ "generatedAt": "2026-12-12T02:43:09.323Z",
+ "source": "ebird_06c49057-26d3-407a-84a8-6eb01d29b568.zip",
+ "dateRange": [
+  "2021-03-28",
+  "2026-10-14"
+ ],
+ "counties": {
+  "10003": {
+   "name": "New Castle",
+   "species": 13,
+   "checklists": 1,
+   "firstDate": "2023-06-03",
+   "lastDate": "2023-06-03"
+  },
+  "11001": {
+   "name": "District of Columbia",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2025-06-20",
+   "lastDate": "2025-06-20"
+  },
+  "12003": {
+   "name": "Baker",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2026-01-13",
+   "lastDate": "2026-01-13"
+  },
+  "12009": {
+   "name": "Brevard",
+   "species": 13,
+   "checklists": 3,
+   "firstDate": "2026-01-16",
+   "lastDate": "2026-01-19"
+  },
+  "12023": {
+   "name": "Columbia",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2026-01-12",
+   "lastDate": "2026-01-12"
+  },
+  "12031": {
+   "name": "Duval",
+   "species": 5,
+   "checklists": 3,
+   "firstDate": "2026-01-13",
+   "lastDate": "2026-01-14"
+  },
+  "12035": {
+   "name": "Flagler",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2026-01-15",
+   "lastDate": "2026-01-15"
+  },
+  "12047": {
+   "name": "Hamilton",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2026-01-20",
+   "lastDate": "2026-01-20"
+  },
+  "12063": {
+   "name": "Jackson",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2026-01-09",
+   "lastDate": "2026-01-09"
+  },
+  "12079": {
+   "name": "Madison",
+   "species": 12,
+   "checklists": 2,
+   "firstDate": "2026-01-11",
+   "lastDate": "2026-01-12"
+  },
+  "12083": {
+   "name": "Marion",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2026-01-20",
+   "lastDate": "2026-01-20"
+  },
+  "12095": {
+   "name": "Orange",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2026-01-15",
+   "lastDate": "2026-01-15"
+  },
+  "12109": {
+   "name": "St. Johns",
+   "species": 1,
+   "checklists": 2,
+   "firstDate": "2026-01-15",
+   "lastDate": "2026-01-15"
+  },
+  "12117": {
+   "name": "Seminole",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2026-01-15",
+   "lastDate": "2026-01-15"
+  },
+  "12119": {
+   "name": "Sumter",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2026-01-20",
+   "lastDate": "2026-01-20"
+  },
+  "12121": {
+   "name": "Suwannee",
+   "species": 2,
+   "checklists": 2,
+   "firstDate": "2026-01-12",
+   "lastDate": "2026-01-12"
+  },
+  "12127": {
+   "name": "Volusia",
+   "species": 5,
+   "checklists": 2,
+   "firstDate": "2026-01-15",
+   "lastDate": "2026-01-15"
+  },
+  "13027": {
+   "name": "Brooks",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2026-01-11",
+   "lastDate": "2026-01-11"
+  },
+  "13047": {
+   "name": "Catoosa",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2026-01-21",
+   "lastDate": "2026-01-21"
+  },
+  "13087": {
+   "name": "Decatur",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2026-01-10",
+   "lastDate": "2026-01-10"
+  },
+  "13131": {
+   "name": "Grady",
+   "species": 2,
+   "checklists": 2,
+   "firstDate": "2026-01-10",
+   "lastDate": "2026-01-11"
+  },
+  "13253": {
+   "name": "Seminole",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2026-01-10",
+   "lastDate": "2026-01-10"
+  },
+  "13275": {
+   "name": "Thomas",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2026-01-11",
+   "lastDate": "2026-01-11"
+  },
+  "13285": {
+   "name": "Troup",
+   "species": 21,
+   "checklists": 2,
+   "firstDate": "2022-06-05",
+   "lastDate": "2022-06-05"
+  },
+  "15003": {
+   "name": "Honolulu",
+   "species": 23,
+   "checklists": 6,
+   "firstDate": "2022-03-15",
+   "lastDate": "2022-03-20"
+  },
+  "15009": {
+   "name": "Maui",
+   "species": 14,
+   "checklists": 2,
+   "firstDate": "2022-03-17",
+   "lastDate": "2022-03-17"
+  },
+  "17007": {
+   "name": "Boone",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2026-04-11",
+   "lastDate": "2026-04-11"
+  },
+  "17011": {
+   "name": "Bureau",
+   "species": 12,
+   "checklists": 1,
+   "firstDate": "2025-05-28",
+   "lastDate": "2025-05-28"
+  },
+  "17031": {
+   "name": "Cook",
+   "species": 33,
+   "checklists": 2,
+   "firstDate": "2023-12-16",
+   "lastDate": "2024-04-06"
+  },
+  "17043": {
+   "name": "DuPage",
+   "species": 11,
+   "checklists": 1,
+   "firstDate": "2024-02-25",
+   "lastDate": "2024-02-25"
+  },
+  "17073": {
+   "name": "Henry",
+   "species": 10,
+   "checklists": 2,
+   "firstDate": "2025-05-27",
+   "lastDate": "2025-05-27"
+  },
+  "17085": {
+   "name": "Jo Daviess",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2024-10-11",
+   "lastDate": "2024-10-11"
+  },
+  "17089": {
+   "name": "Kane",
+   "species": 8,
+   "checklists": 1,
+   "firstDate": "2024-02-25",
+   "lastDate": "2024-02-25"
+  },
+  "17093": {
+   "name": "Kendall",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2025-05-29",
+   "lastDate": "2025-05-29"
+  },
+  "17097": {
+   "name": "Lake",
+   "species": 25,
+   "checklists": 2,
+   "firstDate": "2022-04-30",
+   "lastDate": "2024-04-06"
+  },
+  "17099": {
+   "name": "La Salle",
+   "species": 7,
+   "checklists": 1,
+   "firstDate": "2025-05-29",
+   "lastDate": "2025-05-29"
+  },
+  "17111": {
+   "name": "McHenry",
+   "species": 14,
+   "checklists": 1,
+   "firstDate": "2024-02-25",
+   "lastDate": "2024-02-25"
+  },
+  "17113": {
+   "name": "McLean",
+   "species": 15,
+   "checklists": 1,
+   "firstDate": "2025-08-29",
+   "lastDate": "2025-08-29"
+  },
+  "17161": {
+   "name": "Rock Island",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2025-05-27",
+   "lastDate": "2025-05-27"
+  },
+  "17201": {
+   "name": "Winnebago",
+   "species": 9,
+   "checklists": 1,
+   "firstDate": "2023-12-16",
+   "lastDate": "2023-12-16"
+  },
+  "18005": {
+   "name": "Bartholomew",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2025-10-20",
+   "lastDate": "2025-10-20"
+  },
+  "18011": {
+   "name": "Boone",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2026-10-08",
+   "lastDate": "2026-10-08"
+  },
+  "18013": {
+   "name": "Brown",
+   "species": 14,
+   "checklists": 1,
+   "firstDate": "2022-05-14",
+   "lastDate": "2022-05-14"
+  },
+  "18035": {
+   "name": "Delaware",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2025-06-07",
+   "lastDate": "2025-06-07"
+  },
+  "18049": {
+   "name": "Fulton",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2025-06-06",
+   "lastDate": "2025-06-06"
+  },
+  "18057": {
+   "name": "Hamilton",
+   "species": 9,
+   "checklists": 1,
+   "firstDate": "2026-05-11",
+   "lastDate": "2026-05-11"
+  },
+  "18065": {
+   "name": "Henry",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2025-06-08",
+   "lastDate": "2025-06-08"
+  },
+  "18071": {
+   "name": "Jackson",
+   "species": 14,
+   "checklists": 1,
+   "firstDate": "2022-05-14",
+   "lastDate": "2022-05-14"
+  },
+  "18073": {
+   "name": "Jasper",
+   "species": 8,
+   "checklists": 1,
+   "firstDate": "2025-06-06",
+   "lastDate": "2025-06-06"
+  },
+  "18089": {
+   "name": "Lake",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2025-06-05",
+   "lastDate": "2025-06-05"
+  },
+  "18103": {
+   "name": "Miami",
+   "species": 8,
+   "checklists": 1,
+   "firstDate": "2025-06-06",
+   "lastDate": "2025-06-06"
+  },
+  "18135": {
+   "name": "Randolph",
+   "species": 6,
+   "checklists": 2,
+   "firstDate": "2025-06-08",
+   "lastDate": "2025-06-09"
+  },
+  "18137": {
+   "name": "Ripley",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2026-10-08",
+   "lastDate": "2026-10-08"
+  },
+  "18141": {
+   "name": "St. Joseph",
+   "species": 22,
+   "checklists": 2,
+   "firstDate": "2023-04-29",
+   "lastDate": "2023-04-29"
+  },
+  "18149": {
+   "name": "Starke",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2025-06-06",
+   "lastDate": "2025-06-06"
+  },
+  "18157": {
+   "name": "Tippecanoe",
+   "species": 27,
+   "checklists": 1,
+   "firstDate": "2026-05-10",
+   "lastDate": "2026-05-10"
+  },
+  "18177": {
+   "name": "Wayne",
+   "species": 4,
+   "checklists": 2,
+   "firstDate": "2025-06-08",
+   "lastDate": "2025-06-08"
+  },
+  "18181": {
+   "name": "White",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2026-10-08",
+   "lastDate": "2026-10-08"
+  },
+  "19005": {
+   "name": "Allamakee",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2021-11-28",
+   "lastDate": "2021-11-28"
+  },
+  "19009": {
+   "name": "Audubon",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2025-05-21",
+   "lastDate": "2025-05-21"
+  },
+  "19029": {
+   "name": "Cass",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2025-05-21",
+   "lastDate": "2025-05-21"
+  },
+  "19033": {
+   "name": "Cerro Gordo",
+   "species": 13,
+   "checklists": 1,
+   "firstDate": "2021-08-29",
+   "lastDate": "2021-08-29"
+  },
+  "19049": {
+   "name": "Dallas",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2025-05-22",
+   "lastDate": "2025-05-22"
+  },
+  "19077": {
+   "name": "Guthrie",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2025-05-21",
+   "lastDate": "2025-05-21"
+  },
+  "19095": {
+   "name": "Iowa",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2025-05-24",
+   "lastDate": "2025-05-24"
+  },
+  "19099": {
+   "name": "Jasper",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2025-05-22",
+   "lastDate": "2025-05-22"
+  },
+  "19103": {
+   "name": "Johnson",
+   "species": 11,
+   "checklists": 2,
+   "firstDate": "2025-05-24",
+   "lastDate": "2025-05-25"
+  },
+  "19131": {
+   "name": "Mitchell",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2021-09-11",
+   "lastDate": "2021-09-11"
+  },
+  "19139": {
+   "name": "Muscatine",
+   "species": 21,
+   "checklists": 3,
+   "firstDate": "2025-05-26",
+   "lastDate": "2025-05-26"
+  },
+  "19153": {
+   "name": "Polk",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2025-05-22",
+   "lastDate": "2025-05-22"
+  },
+  "19155": {
+   "name": "Pottawattamie",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2025-05-20",
+   "lastDate": "2025-05-20"
+  },
+  "19157": {
+   "name": "Poweshiek",
+   "species": 11,
+   "checklists": 1,
+   "firstDate": "2025-05-24",
+   "lastDate": "2025-05-24"
+  },
+  "19163": {
+   "name": "Scott",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2025-05-27",
+   "lastDate": "2025-05-27"
+  },
+  "19195": {
+   "name": "Worth",
+   "species": 11,
+   "checklists": 1,
+   "firstDate": "2021-08-29",
+   "lastDate": "2021-08-29"
+  },
+  "20133": {
+   "name": "Neosho",
+   "species": 19,
+   "checklists": 1,
+   "firstDate": "2022-09-10",
+   "lastDate": "2022-09-10"
+  },
+  "21013": {
+   "name": "Bell",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2025-10-20",
+   "lastDate": "2025-10-20"
+  },
+  "21067": {
+   "name": "Fayette",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2026-10-08",
+   "lastDate": "2026-10-08"
+  },
+  "21093": {
+   "name": "Hardin",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2022-05-14",
+   "lastDate": "2022-05-14"
+  },
+  "21095": {
+   "name": "Harlan",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2026-10-09",
+   "lastDate": "2026-10-09"
+  },
+  "22015": {
+   "name": "Bossier",
+   "species": 8,
+   "checklists": 1,
+   "firstDate": "2022-11-13",
+   "lastDate": "2022-11-13"
+  },
+  "23009": {
+   "name": "Hancock",
+   "species": 18,
+   "checklists": 3,
+   "firstDate": "2023-05-13",
+   "lastDate": "2023-05-14"
+  },
+  "24001": {
+   "name": "Allegany",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2025-06-17",
+   "lastDate": "2025-06-17"
+  },
+  "24005": {
+   "name": "Baltimore",
+   "species": 13,
+   "checklists": 1,
+   "firstDate": "2025-12-25",
+   "lastDate": "2025-12-25"
+  },
+  "24013": {
+   "name": "Carroll",
+   "species": 16,
+   "checklists": 1,
+   "firstDate": "2023-06-03",
+   "lastDate": "2023-06-03"
+  },
+  "24021": {
+   "name": "Frederick",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2025-06-19",
+   "lastDate": "2025-06-19"
+  },
+  "24027": {
+   "name": "Howard",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2025-06-24",
+   "lastDate": "2025-06-24"
+  },
+  "24031": {
+   "name": "Montgomery",
+   "species": 9,
+   "checklists": 2,
+   "firstDate": "2025-06-19",
+   "lastDate": "2025-12-27"
+  },
+  "24033": {
+   "name": "Prince George's",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2025-06-22",
+   "lastDate": "2025-06-22"
+  },
+  "24043": {
+   "name": "Washington",
+   "species": 6,
+   "checklists": 2,
+   "firstDate": "2025-06-18",
+   "lastDate": "2025-06-19"
+  },
+  "25015": {
+   "name": "Hampshire",
+   "species": 20,
+   "checklists": 1,
+   "firstDate": "2023-05-27",
+   "lastDate": "2023-05-27"
+  },
+  "26003": {
+   "name": "Alger",
+   "species": 10,
+   "checklists": 1,
+   "firstDate": "2022-04-23",
+   "lastDate": "2022-04-23"
+  },
+  "26013": {
+   "name": "Baraga",
+   "species": 20,
+   "checklists": 2,
+   "firstDate": "2022-04-03",
+   "lastDate": "2022-04-24"
+  },
+  "26033": {
+   "name": "Chippewa",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2022-04-23",
+   "lastDate": "2022-04-23"
+  },
+  "26041": {
+   "name": "Delta",
+   "species": 9,
+   "checklists": 1,
+   "firstDate": "2022-04-03",
+   "lastDate": "2022-04-03"
+  },
+  "26043": {
+   "name": "Dickinson",
+   "species": 7,
+   "checklists": 1,
+   "firstDate": "2022-04-09",
+   "lastDate": "2022-04-09"
+  },
+  "26053": {
+   "name": "Gogebic",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2022-04-17",
+   "lastDate": "2022-04-17"
+  },
+  "26061": {
+   "name": "Houghton",
+   "species": 9,
+   "checklists": 5,
+   "firstDate": "2022-03-05",
+   "lastDate": "2022-04-24"
+  },
+  "26071": {
+   "name": "Iron",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2022-04-09",
+   "lastDate": "2022-04-09"
+  },
+  "26083": {
+   "name": "Keweenaw",
+   "species": 5,
+   "checklists": 2,
+   "firstDate": "2022-04-16",
+   "lastDate": "2022-04-24"
+  },
+  "26095": {
+   "name": "Luce",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2022-04-23",
+   "lastDate": "2022-04-23"
+  },
+  "26097": {
+   "name": "Mackinac",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2022-04-23",
+   "lastDate": "2022-04-23"
+  },
+  "26103": {
+   "name": "Marquette",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2022-04-03",
+   "lastDate": "2022-04-03"
+  },
+  "26109": {
+   "name": "Menominee",
+   "species": 9,
+   "checklists": 1,
+   "firstDate": "2022-04-09",
+   "lastDate": "2022-04-09"
+  },
+  "26131": {
+   "name": "Ontonagon",
+   "species": 7,
+   "checklists": 1,
+   "firstDate": "2022-04-17",
+   "lastDate": "2022-04-17"
+  },
+  "26153": {
+   "name": "Schoolcraft",
+   "species": 12,
+   "checklists": 1,
+   "firstDate": "2022-04-23",
+   "lastDate": "2022-04-23"
+  },
+  "26163": {
+   "name": "Wayne",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2026-10-14",
+   "lastDate": "2026-10-14"
+  },
+  "27013": {
+   "name": "Blue Earth",
+   "species": 16,
+   "checklists": 1,
+   "firstDate": "2021-05-01",
+   "lastDate": "2021-05-01"
+  },
+  "27015": {
+   "name": "Brown",
+   "species": 12,
+   "checklists": 1,
+   "firstDate": "2021-05-02",
+   "lastDate": "2021-05-02"
+  },
+  "27033": {
+   "name": "Cottonwood",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2021-10-02",
+   "lastDate": "2021-10-02"
+  },
+  "27037": {
+   "name": "Dakota",
+   "species": 7,
+   "checklists": 1,
+   "firstDate": "2021-10-17",
+   "lastDate": "2021-10-17"
+  },
+  "27039": {
+   "name": "Dodge",
+   "species": 11,
+   "checklists": 1,
+   "firstDate": "2021-06-20",
+   "lastDate": "2021-06-20"
+  },
+  "27043": {
+   "name": "Faribault",
+   "species": 20,
+   "checklists": 2,
+   "firstDate": "2021-07-11",
+   "lastDate": "2021-07-14"
+  },
+  "27045": {
+   "name": "Fillmore",
+   "species": 16,
+   "checklists": 1,
+   "firstDate": "2021-05-09",
+   "lastDate": "2021-05-09"
+  },
+  "27047": {
+   "name": "Freeborn",
+   "species": 49,
+   "checklists": 8,
+   "firstDate": "2021-04-18",
+   "lastDate": "2021-08-29"
+  },
+  "27049": {
+   "name": "Goodhue",
+   "species": 16,
+   "checklists": 1,
+   "firstDate": "2021-05-31",
+   "lastDate": "2021-05-31"
+  },
+  "27053": {
+   "name": "Hennepin",
+   "species": 0,
+   "checklists": 1,
+   "firstDate": "2022-03-13",
+   "lastDate": "2022-03-13"
+  },
+  "27055": {
+   "name": "Houston",
+   "species": 19,
+   "checklists": 1,
+   "firstDate": "2021-05-22",
+   "lastDate": "2021-05-22"
+  },
+  "27063": {
+   "name": "Jackson",
+   "species": 14,
+   "checklists": 1,
+   "firstDate": "2021-06-08",
+   "lastDate": "2021-06-08"
+  },
+  "27075": {
+   "name": "Lake",
+   "species": 30,
+   "checklists": 1,
+   "firstDate": "2025-07-04",
+   "lastDate": "2025-07-04"
+  },
+  "27079": {
+   "name": "Le Sueur",
+   "species": 12,
+   "checklists": 5,
+   "firstDate": "2021-04-10",
+   "lastDate": "2021-11-13"
+  },
+  "27081": {
+   "name": "Lincoln",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2021-10-02",
+   "lastDate": "2021-10-02"
+  },
+  "27083": {
+   "name": "Lyon",
+   "species": 11,
+   "checklists": 1,
+   "firstDate": "2021-07-10",
+   "lastDate": "2021-07-10"
+  },
+  "27091": {
+   "name": "Martin",
+   "species": 21,
+   "checklists": 1,
+   "firstDate": "2021-08-28",
+   "lastDate": "2021-08-28"
+  },
+  "27099": {
+   "name": "Mower",
+   "species": 13,
+   "checklists": 2,
+   "firstDate": "2021-04-25",
+   "lastDate": "2021-11-28"
+  },
+  "27101": {
+   "name": "Murray",
+   "species": 15,
+   "checklists": 1,
+   "firstDate": "2021-07-18",
+   "lastDate": "2021-07-18"
+  },
+  "27103": {
+   "name": "Nicollet",
+   "species": 24,
+   "checklists": 1,
+   "firstDate": "2021-05-08",
+   "lastDate": "2021-05-08"
+  },
+  "27105": {
+   "name": "Nobles",
+   "species": 7,
+   "checklists": 1,
+   "firstDate": "2021-10-02",
+   "lastDate": "2021-10-02"
+  },
+  "27109": {
+   "name": "Olmsted",
+   "species": 17,
+   "checklists": 1,
+   "firstDate": "2021-06-05",
+   "lastDate": "2021-06-05"
+  },
+  "27117": {
+   "name": "Pipestone",
+   "species": 17,
+   "checklists": 1,
+   "firstDate": "2021-06-13",
+   "lastDate": "2021-06-13"
+  },
+  "27127": {
+   "name": "Redwood",
+   "species": 13,
+   "checklists": 1,
+   "firstDate": "2021-07-10",
+   "lastDate": "2021-07-10"
+  },
+  "27131": {
+   "name": "Rice",
+   "species": 17,
+   "checklists": 3,
+   "firstDate": "2021-04-18",
+   "lastDate": "2021-11-22"
+  },
+  "27133": {
+   "name": "Rock",
+   "species": 21,
+   "checklists": 1,
+   "firstDate": "2021-06-13",
+   "lastDate": "2021-06-13"
+  },
+  "27137": {
+   "name": "St. Louis",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2025-07-05",
+   "lastDate": "2025-07-05"
+  },
+  "27139": {
+   "name": "Scott",
+   "species": 33,
+   "checklists": 2,
+   "firstDate": "2021-04-24",
+   "lastDate": "2021-05-15"
+  },
+  "27143": {
+   "name": "Sibley",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2021-11-07",
+   "lastDate": "2021-11-07"
+  },
+  "27147": {
+   "name": "Steele",
+   "species": 45,
+   "checklists": 30,
+   "firstDate": "2021-03-28",
+   "lastDate": "2022-01-23"
+  },
+  "27157": {
+   "name": "Wabasha",
+   "species": 2,
+   "checklists": 2,
+   "firstDate": "2021-04-11",
+   "lastDate": "2021-04-11"
+  },
+  "27161": {
+   "name": "Waseca",
+   "species": 29,
+   "checklists": 4,
+   "firstDate": "2021-05-11",
+   "lastDate": "2021-10-16"
+  },
+  "27163": {
+   "name": "Washington",
+   "species": 13,
+   "checklists": 1,
+   "firstDate": "2021-07-03",
+   "lastDate": "2021-07-03"
+  },
+  "27165": {
+   "name": "Watonwan",
+   "species": 11,
+   "checklists": 1,
+   "firstDate": "2021-08-28",
+   "lastDate": "2021-08-28"
+  },
+  "27169": {
+   "name": "Winona",
+   "species": 21,
+   "checklists": 3,
+   "firstDate": "2021-04-04",
+   "lastDate": "2021-06-12"
+  },
+  "27173": {
+   "name": "Yellow Medicine",
+   "species": 20,
+   "checklists": 1,
+   "firstDate": "2021-07-10",
+   "lastDate": "2021-07-10"
+  },
+  "28103": {
+   "name": "Noxubee",
+   "species": 17,
+   "checklists": 1,
+   "firstDate": "2022-05-21",
+   "lastDate": "2022-05-21"
+  },
+  "29009": {
+   "name": "Barry",
+   "species": 8,
+   "checklists": 1,
+   "firstDate": "2022-09-03",
+   "lastDate": "2022-09-03"
+  },
+  "29189": {
+   "name": "St. Louis",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2024-09-02",
+   "lastDate": "2024-09-02"
+  },
+  "29510": {
+   "name": "St. Louis City",
+   "species": 13,
+   "checklists": 5,
+   "firstDate": "2024-08-30",
+   "lastDate": "2025-08-30"
+  },
+  "31003": {
+   "name": "Antelope",
+   "species": 6,
+   "checklists": 2,
+   "firstDate": "2025-05-16",
+   "lastDate": "2025-05-17"
+  },
+  "31013": {
+   "name": "Box Butte",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2021-10-28",
+   "lastDate": "2021-10-28"
+  },
+  "31017": {
+   "name": "Brown",
+   "species": 4,
+   "checklists": 2,
+   "firstDate": "2025-05-15",
+   "lastDate": "2025-05-15"
+  },
+  "31031": {
+   "name": "Cherry",
+   "species": 17,
+   "checklists": 2,
+   "firstDate": "2025-05-13",
+   "lastDate": "2025-05-15"
+  },
+  "31039": {
+   "name": "Cuming",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2025-05-17",
+   "lastDate": "2025-05-17"
+  },
+  "31041": {
+   "name": "Custer",
+   "species": 12,
+   "checklists": 1,
+   "firstDate": "2023-04-22",
+   "lastDate": "2023-04-22"
+  },
+  "31045": {
+   "name": "Dawes",
+   "species": 9,
+   "checklists": 1,
+   "firstDate": "2025-05-11",
+   "lastDate": "2025-05-11"
+  },
+  "31055": {
+   "name": "Douglas",
+   "species": 8,
+   "checklists": 2,
+   "firstDate": "2025-05-19",
+   "lastDate": "2025-05-19"
+  },
+  "31071": {
+   "name": "Garfield",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2021-10-27",
+   "lastDate": "2021-10-27"
+  },
+  "31089": {
+   "name": "Holt",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2025-05-16",
+   "lastDate": "2025-05-16"
+  },
+  "31115": {
+   "name": "Loup",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2021-10-27",
+   "lastDate": "2021-10-27"
+  },
+  "31119": {
+   "name": "Madison",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2025-05-17",
+   "lastDate": "2025-05-17"
+  },
+  "31149": {
+   "name": "Rock",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2025-05-15",
+   "lastDate": "2025-05-15"
+  },
+  "31157": {
+   "name": "Scotts Bluff",
+   "species": 9,
+   "checklists": 2,
+   "firstDate": "2021-10-28",
+   "lastDate": "2025-05-10"
+  },
+  "31161": {
+   "name": "Sheridan",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2025-05-11",
+   "lastDate": "2025-05-11"
+  },
+  "31165": {
+   "name": "Sioux",
+   "species": 6,
+   "checklists": 2,
+   "firstDate": "2025-05-10",
+   "lastDate": "2025-05-10"
+  },
+  "31171": {
+   "name": "Thomas",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2021-10-27",
+   "lastDate": "2021-10-27"
+  },
+  "32001": {
+   "name": "Churchill",
+   "species": 18,
+   "checklists": 1,
+   "firstDate": "2023-02-24",
+   "lastDate": "2023-02-24"
+  },
+  "33007": {
+   "name": "Coos",
+   "species": 8,
+   "checklists": 1,
+   "firstDate": "2023-05-14",
+   "lastDate": "2023-05-14"
+  },
+  "34025": {
+   "name": "Monmouth",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2023-06-03",
+   "lastDate": "2023-06-03"
+  },
+  "35045": {
+   "name": "San Juan",
+   "species": 12,
+   "checklists": 2,
+   "firstDate": "2023-02-05",
+   "lastDate": "2023-02-05"
+  },
+  "36029": {
+   "name": "Erie",
+   "species": 24,
+   "checklists": 1,
+   "firstDate": "2023-04-30",
+   "lastDate": "2023-04-30"
+  },
+  "37007": {
+   "name": "Anson",
+   "species": 42,
+   "checklists": 2,
+   "firstDate": "2023-07-08",
+   "lastDate": "2023-09-09"
+  },
+  "37011": {
+   "name": "Avery",
+   "species": 2,
+   "checklists": 2,
+   "firstDate": "2026-10-11",
+   "lastDate": "2026-10-12"
+  },
+  "37017": {
+   "name": "Bladen",
+   "species": 8,
+   "checklists": 1,
+   "firstDate": "2023-07-09",
+   "lastDate": "2023-07-09"
+  },
+  "37023": {
+   "name": "Burke",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2026-10-12",
+   "lastDate": "2026-10-12"
+  },
+  "37025": {
+   "name": "Cabarrus",
+   "species": 31,
+   "checklists": 10,
+   "firstDate": "2023-06-07",
+   "lastDate": "2023-09-24"
+  },
+  "37035": {
+   "name": "Catawba",
+   "species": 24,
+   "checklists": 2,
+   "firstDate": "2023-08-05",
+   "lastDate": "2023-09-02"
+  },
+  "37111": {
+   "name": "McDowell",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2026-10-11",
+   "lastDate": "2026-10-11"
+  },
+  "37119": {
+   "name": "Mecklenburg",
+   "species": 52,
+   "checklists": 6,
+   "firstDate": "2023-06-12",
+   "lastDate": "2023-10-08"
+  },
+  "37121": {
+   "name": "Mitchell",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2026-10-11",
+   "lastDate": "2026-10-11"
+  },
+  "37129": {
+   "name": "New Hanover",
+   "species": 10,
+   "checklists": 1,
+   "firstDate": "2023-07-08",
+   "lastDate": "2023-07-08"
+  },
+  "37133": {
+   "name": "Onslow",
+   "species": 11,
+   "checklists": 2,
+   "firstDate": "2023-07-09",
+   "lastDate": "2023-07-09"
+  },
+  "37135": {
+   "name": "Orange",
+   "species": 2,
+   "checklists": 2,
+   "firstDate": "2026-10-12",
+   "lastDate": "2026-10-12"
+  },
+  "37159": {
+   "name": "Rowan",
+   "species": 10,
+   "checklists": 1,
+   "firstDate": "2023-08-20",
+   "lastDate": "2023-08-20"
+  },
+  "37167": {
+   "name": "Stanly",
+   "species": 29,
+   "checklists": 1,
+   "firstDate": "2023-06-24",
+   "lastDate": "2023-06-24"
+  },
+  "37183": {
+   "name": "Wake",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2026-10-13",
+   "lastDate": "2026-10-13"
+  },
+  "37189": {
+   "name": "Watauga",
+   "species": 5,
+   "checklists": 2,
+   "firstDate": "2025-10-16",
+   "lastDate": "2025-10-16"
+  },
+  "39019": {
+   "name": "Carroll",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2025-06-13",
+   "lastDate": "2025-06-13"
+  },
+  "39023": {
+   "name": "Clark",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2025-06-09",
+   "lastDate": "2025-06-09"
+  },
+  "39049": {
+   "name": "Franklin",
+   "species": 3,
+   "checklists": 2,
+   "firstDate": "2025-06-10",
+   "lastDate": "2025-06-10"
+  },
+  "39067": {
+   "name": "Harrison",
+   "species": 11,
+   "checklists": 2,
+   "firstDate": "2025-06-13",
+   "lastDate": "2025-06-13"
+  },
+  "39075": {
+   "name": "Holmes",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2025-06-12",
+   "lastDate": "2025-06-12"
+  },
+  "39081": {
+   "name": "Jefferson",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2025-06-13",
+   "lastDate": "2025-06-13"
+  },
+  "39083": {
+   "name": "Knox",
+   "species": 8,
+   "checklists": 1,
+   "firstDate": "2025-06-11",
+   "lastDate": "2025-06-11"
+  },
+  "39089": {
+   "name": "Licking",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2025-06-10",
+   "lastDate": "2025-06-10"
+  },
+  "39097": {
+   "name": "Madison",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2025-06-10",
+   "lastDate": "2025-06-10"
+  },
+  "39113": {
+   "name": "Montgomery",
+   "species": 10,
+   "checklists": 1,
+   "firstDate": "2025-06-08",
+   "lastDate": "2025-06-08"
+  },
+  "39135": {
+   "name": "Preble",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2025-06-08",
+   "lastDate": "2025-06-08"
+  },
+  "39151": {
+   "name": "Stark",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2025-06-12",
+   "lastDate": "2025-06-12"
+  },
+  "39157": {
+   "name": "Tuscarawas",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2025-06-13",
+   "lastDate": "2025-06-13"
+  },
+  "39169": {
+   "name": "Wayne",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2025-06-12",
+   "lastDate": "2025-06-12"
+  },
+  "39171": {
+   "name": "Williams",
+   "species": 23,
+   "checklists": 1,
+   "firstDate": "2023-04-29",
+   "lastDate": "2023-04-29"
+  },
+  "40021": {
+   "name": "Cherokee",
+   "species": 15,
+   "checklists": 1,
+   "firstDate": "2022-08-06",
+   "lastDate": "2022-08-06"
+  },
+  "40091": {
+   "name": "McIntosh",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2022-10-30",
+   "lastDate": "2022-10-30"
+  },
+  "40111": {
+   "name": "Okmulgee",
+   "species": 21,
+   "checklists": 2,
+   "firstDate": "2022-10-30",
+   "lastDate": "2022-10-30"
+  },
+  "40135": {
+   "name": "Sequoyah",
+   "species": 53,
+   "checklists": 4,
+   "firstDate": "2022-08-06",
+   "lastDate": "2022-09-25"
+  },
+  "41005": {
+   "name": "Clackamas",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2026-03-22",
+   "lastDate": "2026-03-22"
+  },
+  "41027": {
+   "name": "Hood River",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2026-03-22",
+   "lastDate": "2026-03-22"
+  },
+  "41051": {
+   "name": "Multnomah",
+   "species": 40,
+   "checklists": 3,
+   "firstDate": "2026-03-20",
+   "lastDate": "2026-03-23"
+  },
+  "41067": {
+   "name": "Washington",
+   "species": 36,
+   "checklists": 1,
+   "firstDate": "2026-03-24",
+   "lastDate": "2026-03-24"
+  },
+  "42003": {
+   "name": "Allegheny",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2025-06-14",
+   "lastDate": "2025-06-14"
+  },
+  "42049": {
+   "name": "Erie",
+   "species": 39,
+   "checklists": 1,
+   "firstDate": "2023-04-30",
+   "lastDate": "2023-04-30"
+  },
+  "42111": {
+   "name": "Somerset",
+   "species": 6,
+   "checklists": 2,
+   "firstDate": "2025-06-16",
+   "lastDate": "2025-06-17"
+  },
+  "42125": {
+   "name": "Washington",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2025-06-14",
+   "lastDate": "2025-06-14"
+  },
+  "42129": {
+   "name": "Westmoreland",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2025-06-15",
+   "lastDate": "2025-06-15"
+  },
+  "44009": {
+   "name": "Washington",
+   "species": 21,
+   "checklists": 1,
+   "firstDate": "2023-05-27",
+   "lastDate": "2023-05-27"
+  },
+  "45019": {
+   "name": "Charleston",
+   "species": 7,
+   "checklists": 1,
+   "firstDate": "2023-09-16",
+   "lastDate": "2023-09-16"
+  },
+  "45023": {
+   "name": "Chester",
+   "species": 30,
+   "checklists": 2,
+   "firstDate": "2023-07-29",
+   "lastDate": "2023-07-29"
+  },
+  "45043": {
+   "name": "Georgetown",
+   "species": 38,
+   "checklists": 2,
+   "firstDate": "2023-09-17",
+   "lastDate": "2023-09-30"
+  },
+  "45045": {
+   "name": "Greenville",
+   "species": 19,
+   "checklists": 1,
+   "firstDate": "2023-08-27",
+   "lastDate": "2023-08-27"
+  },
+  "46067": {
+   "name": "Hutchinson",
+   "species": 16,
+   "checklists": 1,
+   "firstDate": "2023-04-22",
+   "lastDate": "2023-04-22"
+  },
+  "47019": {
+   "name": "Carter",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2025-10-20",
+   "lastDate": "2025-10-20"
+  },
+  "47119": {
+   "name": "Maury",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2026-01-06",
+   "lastDate": "2026-01-06"
+  },
+  "47149": {
+   "name": "Rutherford",
+   "species": 14,
+   "checklists": 2,
+   "firstDate": "2022-05-15",
+   "lastDate": "2022-05-15"
+  },
+  "47163": {
+   "name": "Sullivan",
+   "species": 2,
+   "checklists": 2,
+   "firstDate": "2025-10-20",
+   "lastDate": "2026-10-09"
+  },
+  "47189": {
+   "name": "Wilson",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2022-05-15",
+   "lastDate": "2022-05-15"
+  },
+  "48203": {
+   "name": "Harrison",
+   "species": 8,
+   "checklists": 1,
+   "firstDate": "2022-11-13",
+   "lastDate": "2022-11-13"
+  },
+  "49019": {
+   "name": "Grand",
+   "species": 9,
+   "checklists": 2,
+   "firstDate": "2023-02-18",
+   "lastDate": "2023-03-26"
+  },
+  "49037": {
+   "name": "San Juan",
+   "species": 13,
+   "checklists": 1,
+   "firstDate": "2023-02-18",
+   "lastDate": "2023-02-18"
+  },
+  "50007": {
+   "name": "Chittenden",
+   "species": 7,
+   "checklists": 1,
+   "firstDate": "2023-05-01",
+   "lastDate": "2023-05-01"
+  },
+  "50009": {
+   "name": "Essex",
+   "species": 16,
+   "checklists": 2,
+   "firstDate": "2023-05-06",
+   "lastDate": "2023-05-21"
+  },
+  "50011": {
+   "name": "Franklin",
+   "species": 7,
+   "checklists": 1,
+   "firstDate": "2023-05-06",
+   "lastDate": "2023-05-06"
+  },
+  "50013": {
+   "name": "Grand Isle",
+   "species": 12,
+   "checklists": 1,
+   "firstDate": "2023-05-06",
+   "lastDate": "2023-05-06"
+  },
+  "50015": {
+   "name": "Lamoille",
+   "species": 10,
+   "checklists": 1,
+   "firstDate": "2023-05-07",
+   "lastDate": "2023-05-07"
+  },
+  "50019": {
+   "name": "Orleans",
+   "species": 29,
+   "checklists": 6,
+   "firstDate": "2023-05-01",
+   "lastDate": "2023-05-25"
+  },
+  "51029": {
+   "name": "Buckingham",
+   "species": 32,
+   "checklists": 1,
+   "firstDate": "2023-06-04",
+   "lastDate": "2023-06-04"
+  },
+  "51077": {
+   "name": "Grayson",
+   "species": 8,
+   "checklists": 1,
+   "firstDate": "2026-10-10",
+   "lastDate": "2026-10-10"
+  },
+  "51105": {
+   "name": "Lee",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2025-10-20",
+   "lastDate": "2025-10-20"
+  },
+  "51169": {
+   "name": "Scott",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2025-10-20",
+   "lastDate": "2025-10-20"
+  },
+  "51191": {
+   "name": "Washington",
+   "species": 2,
+   "checklists": 3,
+   "firstDate": "2026-10-09",
+   "lastDate": "2026-10-09"
+  },
+  "53011": {
+   "name": "Clark",
+   "species": 29,
+   "checklists": 1,
+   "firstDate": "2026-03-21",
+   "lastDate": "2026-03-21"
+  },
+  "54003": {
+   "name": "Berkeley",
+   "species": 21,
+   "checklists": 1,
+   "firstDate": "2023-06-03",
+   "lastDate": "2023-06-03"
+  },
+  "54009": {
+   "name": "Brooke",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2025-06-14",
+   "lastDate": "2025-06-14"
+  },
+  "54011": {
+   "name": "Cabell",
+   "species": 19,
+   "checklists": 1,
+   "firstDate": "2023-11-23",
+   "lastDate": "2023-11-23"
+  },
+  "54065": {
+   "name": "Morgan",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2025-06-18",
+   "lastDate": "2025-06-18"
+  },
+  "55009": {
+   "name": "Brown",
+   "species": 21,
+   "checklists": 1,
+   "firstDate": "2024-03-23",
+   "lastDate": "2024-03-23"
+  },
+  "55025": {
+   "name": "Dane",
+   "species": 27,
+   "checklists": 4,
+   "firstDate": "2021-09-04",
+   "lastDate": "2026-04-20"
+  },
+  "55027": {
+   "name": "Dodge",
+   "species": 23,
+   "checklists": 1,
+   "firstDate": "2024-06-28",
+   "lastDate": "2024-06-28"
+  },
+  "55029": {
+   "name": "Door",
+   "species": 15,
+   "checklists": 1,
+   "firstDate": "2024-03-23",
+   "lastDate": "2024-03-23"
+  },
+  "55031": {
+   "name": "Douglas",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2025-07-05",
+   "lastDate": "2025-07-05"
+  },
+  "55039": {
+   "name": "Fond du Lac",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2026-07-04",
+   "lastDate": "2026-07-04"
+  },
+  "55043": {
+   "name": "Grant",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2024-10-11",
+   "lastDate": "2024-10-11"
+  },
+  "55045": {
+   "name": "Green",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2024-10-13",
+   "lastDate": "2024-10-13"
+  },
+  "55049": {
+   "name": "Iowa",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2024-02-02",
+   "lastDate": "2024-02-02"
+  },
+  "55055": {
+   "name": "Jefferson",
+   "species": 37,
+   "checklists": 1,
+   "firstDate": "2024-05-05",
+   "lastDate": "2024-05-05"
+  },
+  "55059": {
+   "name": "Kenosha",
+   "species": 82,
+   "checklists": 32,
+   "firstDate": "2021-04-03",
+   "lastDate": "2026-06-07"
+  },
+  "55061": {
+   "name": "Kewaunee",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2024-03-23",
+   "lastDate": "2024-03-23"
+  },
+  "55063": {
+   "name": "La Crosse",
+   "species": 7,
+   "checklists": 2,
+   "firstDate": "2025-04-09",
+   "lastDate": "2025-04-10"
+  },
+  "55065": {
+   "name": "Lafayette",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2024-10-11",
+   "lastDate": "2024-10-11"
+  },
+  "55069": {
+   "name": "Lincoln",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2022-03-13",
+   "lastDate": "2022-03-13"
+  },
+  "55071": {
+   "name": "Manitowoc",
+   "species": 15,
+   "checklists": 1,
+   "firstDate": "2024-03-23",
+   "lastDate": "2024-03-23"
+  },
+  "55073": {
+   "name": "Marathon",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2024-12-21",
+   "lastDate": "2024-12-21"
+  },
+  "55075": {
+   "name": "Marinette",
+   "species": 12,
+   "checklists": 1,
+   "firstDate": "2024-03-23",
+   "lastDate": "2024-03-23"
+  },
+  "55077": {
+   "name": "Marquette",
+   "species": 18,
+   "checklists": 1,
+   "firstDate": "2024-08-11",
+   "lastDate": "2024-08-11"
+  },
+  "55079": {
+   "name": "Milwaukee",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2023-08-12",
+   "lastDate": "2023-08-12"
+  },
+  "55081": {
+   "name": "Monroe",
+   "species": 9,
+   "checklists": 2,
+   "firstDate": "2025-04-10",
+   "lastDate": "2025-04-11"
+  },
+  "55083": {
+   "name": "Oconto",
+   "species": 7,
+   "checklists": 1,
+   "firstDate": "2024-03-23",
+   "lastDate": "2024-03-23"
+  },
+  "55085": {
+   "name": "Oneida",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2024-06-29",
+   "lastDate": "2024-06-29"
+  },
+  "55089": {
+   "name": "Ozaukee",
+   "species": 30,
+   "checklists": 2,
+   "firstDate": "2024-05-04",
+   "lastDate": "2026-06-23"
+  },
+  "55097": {
+   "name": "Portage",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2024-08-10",
+   "lastDate": "2024-08-10"
+  },
+  "55101": {
+   "name": "Racine",
+   "species": 46,
+   "checklists": 5,
+   "firstDate": "2024-04-27",
+   "lastDate": "2025-11-01"
+  },
+  "55105": {
+   "name": "Rock",
+   "species": 14,
+   "checklists": 1,
+   "firstDate": "2024-05-05",
+   "lastDate": "2024-05-05"
+  },
+  "55109": {
+   "name": "St. Croix",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2022-03-13",
+   "lastDate": "2022-03-13"
+  },
+  "55111": {
+   "name": "Sauk",
+   "species": 12,
+   "checklists": 2,
+   "firstDate": "2025-04-11",
+   "lastDate": "2025-04-11"
+  },
+  "55117": {
+   "name": "Sheboygan",
+   "species": 8,
+   "checklists": 1,
+   "firstDate": "2025-10-11",
+   "lastDate": "2025-10-11"
+  },
+  "55121": {
+   "name": "Trempealeau",
+   "species": 26,
+   "checklists": 2,
+   "firstDate": "2026-04-18",
+   "lastDate": "2026-04-19"
+  },
+  "55127": {
+   "name": "Walworth",
+   "species": 43,
+   "checklists": 9,
+   "firstDate": "2024-02-10",
+   "lastDate": "2026-07-29"
+  },
+  "55131": {
+   "name": "Washington",
+   "species": 25,
+   "checklists": 1,
+   "firstDate": "2024-05-04",
+   "lastDate": "2024-05-04"
+  },
+  "55133": {
+   "name": "Waukesha",
+   "species": 34,
+   "checklists": 2,
+   "firstDate": "2024-05-04",
+   "lastDate": "2024-06-28"
+  },
+  "55137": {
+   "name": "Waushara",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2024-12-22",
+   "lastDate": "2024-12-22"
+  },
+  "55139": {
+   "name": "Winnebago",
+   "species": 10,
+   "checklists": 1,
+   "firstDate": "2026-07-04",
+   "lastDate": "2026-07-04"
+  },
+  "56021": {
+   "name": "Laramie",
+   "species": 9,
+   "checklists": 2,
+   "firstDate": "2021-10-28",
+   "lastDate": "2025-05-09"
+  },
+  "01007": {
+   "name": "Bibb",
+   "species": 12,
+   "checklists": 1,
+   "firstDate": "2022-05-21",
+   "lastDate": "2022-05-21"
+  },
+  "01009": {
+   "name": "Blount",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2022-05-30",
+   "lastDate": "2022-05-30"
+  },
+  "01027": {
+   "name": "Clay",
+   "species": 10,
+   "checklists": 1,
+   "firstDate": "2022-06-05",
+   "lastDate": "2022-06-05"
+  },
+  "01033": {
+   "name": "Colbert",
+   "species": 11,
+   "checklists": 1,
+   "firstDate": "2022-06-18",
+   "lastDate": "2022-06-18"
+  },
+  "01043": {
+   "name": "Cullman",
+   "species": 8,
+   "checklists": 1,
+   "firstDate": "2022-05-15",
+   "lastDate": "2022-05-15"
+  },
+  "01057": {
+   "name": "Fayette",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2022-05-21",
+   "lastDate": "2022-05-21"
+  },
+  "01059": {
+   "name": "Franklin",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2022-06-18",
+   "lastDate": "2022-06-18"
+  },
+  "01061": {
+   "name": "Geneva",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2026-01-09",
+   "lastDate": "2026-01-09"
+  },
+  "01063": {
+   "name": "Greene",
+   "species": 9,
+   "checklists": 1,
+   "firstDate": "2022-05-28",
+   "lastDate": "2022-05-28"
+  },
+  "01065": {
+   "name": "Hale",
+   "species": 8,
+   "checklists": 1,
+   "firstDate": "2022-05-28",
+   "lastDate": "2022-05-28"
+  },
+  "01069": {
+   "name": "Houston",
+   "species": 3,
+   "checklists": 2,
+   "firstDate": "2026-01-09",
+   "lastDate": "2026-01-09"
+  },
+  "01073": {
+   "name": "Jefferson",
+   "species": 11,
+   "checklists": 1,
+   "firstDate": "2022-05-22",
+   "lastDate": "2022-05-22"
+  },
+  "01075": {
+   "name": "Lamar",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2022-05-21",
+   "lastDate": "2022-05-21"
+  },
+  "01077": {
+   "name": "Lauderdale",
+   "species": 11,
+   "checklists": 1,
+   "firstDate": "2022-06-18",
+   "lastDate": "2022-06-18"
+  },
+  "01079": {
+   "name": "Lawrence",
+   "species": 10,
+   "checklists": 1,
+   "firstDate": "2022-06-18",
+   "lastDate": "2022-06-18"
+  },
+  "01081": {
+   "name": "Lee",
+   "species": 9,
+   "checklists": 1,
+   "firstDate": "2022-06-05",
+   "lastDate": "2022-06-05"
+  },
+  "01083": {
+   "name": "Limestone",
+   "species": 10,
+   "checklists": 1,
+   "firstDate": "2022-05-15",
+   "lastDate": "2022-05-15"
+  },
+  "01089": {
+   "name": "Madison",
+   "species": 12,
+   "checklists": 1,
+   "firstDate": "2022-05-30",
+   "lastDate": "2022-05-30"
+  },
+  "01091": {
+   "name": "Marengo",
+   "species": 11,
+   "checklists": 1,
+   "firstDate": "2022-05-28",
+   "lastDate": "2022-05-28"
+  },
+  "01093": {
+   "name": "Marion",
+   "species": 12,
+   "checklists": 1,
+   "firstDate": "2022-06-18",
+   "lastDate": "2022-06-18"
+  },
+  "01097": {
+   "name": "Mobile",
+   "species": 16,
+   "checklists": 1,
+   "firstDate": "2022-07-17",
+   "lastDate": "2022-07-17"
+  },
+  "01101": {
+   "name": "Montgomery",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2026-01-07",
+   "lastDate": "2026-01-07"
+  },
+  "01103": {
+   "name": "Morgan",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2022-05-30",
+   "lastDate": "2022-05-30"
+  },
+  "01107": {
+   "name": "Pickens",
+   "species": 7,
+   "checklists": 1,
+   "firstDate": "2022-05-21",
+   "lastDate": "2022-05-21"
+  },
+  "01109": {
+   "name": "Pike",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2026-01-07",
+   "lastDate": "2026-01-07"
+  },
+  "01111": {
+   "name": "Randolph",
+   "species": 10,
+   "checklists": 1,
+   "firstDate": "2022-06-05",
+   "lastDate": "2022-06-05"
+  },
+  "01115": {
+   "name": "St. Clair",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2022-06-05",
+   "lastDate": "2022-06-05"
+  },
+  "01117": {
+   "name": "Shelby",
+   "species": 41,
+   "checklists": 16,
+   "firstDate": "2022-05-16",
+   "lastDate": "2022-06-26"
+  },
+  "01119": {
+   "name": "Sumter",
+   "species": 13,
+   "checklists": 1,
+   "firstDate": "2022-05-28",
+   "lastDate": "2022-05-28"
+  },
+  "01121": {
+   "name": "Talladega",
+   "species": 21,
+   "checklists": 1,
+   "firstDate": "2022-06-05",
+   "lastDate": "2022-06-05"
+  },
+  "01125": {
+   "name": "Tuscaloosa",
+   "species": 15,
+   "checklists": 1,
+   "firstDate": "2022-05-21",
+   "lastDate": "2022-05-21"
+  },
+  "01127": {
+   "name": "Walker",
+   "species": 11,
+   "checklists": 1,
+   "firstDate": "2022-05-21",
+   "lastDate": "2022-05-21"
+  },
+  "01131": {
+   "name": "Wilcox",
+   "species": 11,
+   "checklists": 1,
+   "firstDate": "2022-07-17",
+   "lastDate": "2022-07-17"
+  },
+  "01133": {
+   "name": "Winston",
+   "species": 9,
+   "checklists": 1,
+   "firstDate": "2022-06-18",
+   "lastDate": "2022-06-18"
+  },
+  "04001": {
+   "name": "Apache",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2023-02-05",
+   "lastDate": "2023-02-05"
+  },
+  "05001": {
+   "name": "Arkansas",
+   "species": 18,
+   "checklists": 1,
+   "firstDate": "2022-08-01",
+   "lastDate": "2022-08-01"
+  },
+  "05047": {
+   "name": "Franklin",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2022-10-22",
+   "lastDate": "2022-10-22"
+  },
+  "05051": {
+   "name": "Garland",
+   "species": 8,
+   "checklists": 1,
+   "firstDate": "2022-08-27",
+   "lastDate": "2022-08-27"
+  },
+  "05089": {
+   "name": "Marion",
+   "species": 5,
+   "checklists": 1,
+   "firstDate": "2022-10-29",
+   "lastDate": "2022-10-29"
+  },
+  "05115": {
+   "name": "Pope",
+   "species": 15,
+   "checklists": 1,
+   "firstDate": "2022-10-01",
+   "lastDate": "2022-10-01"
+  },
+  "05131": {
+   "name": "Sebastian",
+   "species": 12,
+   "checklists": 5,
+   "firstDate": "2022-08-02",
+   "lastDate": "2022-10-23"
+  },
+  "05143": {
+   "name": "Washington",
+   "species": 13,
+   "checklists": 1,
+   "firstDate": "2022-09-03",
+   "lastDate": "2022-09-03"
+  },
+  "06017": {
+   "name": "El Dorado",
+   "species": 4,
+   "checklists": 3,
+   "firstDate": "2023-02-25",
+   "lastDate": "2023-02-26"
+  },
+  "08001": {
+   "name": "Adams",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2025-05-07",
+   "lastDate": "2025-05-07"
+  },
+  "08029": {
+   "name": "Delta",
+   "species": 65,
+   "checklists": 28,
+   "firstDate": "2023-01-11",
+   "lastDate": "2023-04-15"
+  },
+  "08031": {
+   "name": "Denver",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2021-10-29",
+   "lastDate": "2021-10-29"
+  },
+  "08045": {
+   "name": "Garfield",
+   "species": 3,
+   "checklists": 1,
+   "firstDate": "2023-04-02",
+   "lastDate": "2023-04-02"
+  },
+  "08051": {
+   "name": "Gunnison",
+   "species": 4,
+   "checklists": 1,
+   "firstDate": "2023-04-08",
+   "lastDate": "2023-04-08"
+  },
+  "08059": {
+   "name": "Jefferson",
+   "species": 3,
+   "checklists": 2,
+   "firstDate": "2021-10-29",
+   "lastDate": "2021-10-30"
+  },
+  "08067": {
+   "name": "La Plata",
+   "species": 11,
+   "checklists": 1,
+   "firstDate": "2023-01-29",
+   "lastDate": "2023-01-29"
+  },
+  "08075": {
+   "name": "Logan",
+   "species": 6,
+   "checklists": 1,
+   "firstDate": "2023-04-22",
+   "lastDate": "2023-04-22"
+  },
+  "08077": {
+   "name": "Mesa",
+   "species": 45,
+   "checklists": 6,
+   "firstDate": "2023-01-14",
+   "lastDate": "2023-04-02"
+  },
+  "08083": {
+   "name": "Montezuma",
+   "species": 13,
+   "checklists": 2,
+   "firstDate": "2023-01-29",
+   "lastDate": "2023-02-05"
+  },
+  "08085": {
+   "name": "Montrose",
+   "species": 10,
+   "checklists": 3,
+   "firstDate": "2023-01-14",
+   "lastDate": "2023-03-12"
+  },
+  "08091": {
+   "name": "Ouray",
+   "species": 15,
+   "checklists": 4,
+   "firstDate": "2023-01-14",
+   "lastDate": "2023-04-16"
+  },
+  "08103": {
+   "name": "Rio Blanco",
+   "species": 24,
+   "checklists": 1,
+   "firstDate": "2023-04-02",
+   "lastDate": "2023-04-02"
+  },
+  "08111": {
+   "name": "San Juan",
+   "species": 1,
+   "checklists": 1,
+   "firstDate": "2023-02-05",
+   "lastDate": "2023-02-05"
+  },
+  "08113": {
+   "name": "San Miguel",
+   "species": 2,
+   "checklists": 1,
+   "firstDate": "2023-01-22",
+   "lastDate": "2023-01-22"
+  },
+  "08123": {
+   "name": "Weld",
+   "species": 8,
+   "checklists": 2,
+   "firstDate": "2025-05-08",
+   "lastDate": "2025-05-08"
+  },
+  "09009": {
+   "name": "New Haven",
+   "species": 27,
+   "checklists": 1,
+   "firstDate": "2023-05-27",
+   "lastDate": "2023-05-27"
+  }
+ },
+ "unmatched": {}
+}
