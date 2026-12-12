@@ -64,6 +64,8 @@ tr.done td:first-child::after { content:" ✓"; color:var(--accent); font-weight
 td.num { text-align:right; font-variant-numeric:tabular-nums; }
 td.barcell { width:35%; }
 .scroll { max-height:420px; overflow:auto; }
+.card.states { display:flex; flex-direction:column; }
+.card.states .scroll { flex:1 1 0; max-height:none; min-height:420px; contain:size; }
 .years { display:flex; align-items:flex-end; gap:8px; height:140px; padding-top:16px; }
 .yr { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; height:100%; font-size:11px; }
 .yr i { width:100%; background:var(--accent); border-radius:3px 3px 0 0; min-height:2px; }
@@ -177,7 +179,7 @@ export class EbirdCountyDashboard extends HTMLElement {
     <div class="tip"></div>
   </div>
   <div class="grid">
-    <div class="card">
+    <div class="card states">
       <h3>By state</h3>
       <div class="scroll"><table>
         <thead><tr>${this.#th("name", "State")}${this.#th("visited", "Done")}${this.#th("total", "Total")}${this.#th("pct", "%")}<th></th></tr></thead>
