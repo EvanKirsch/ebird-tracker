@@ -48,7 +48,7 @@ Demo page (outputs to `dist/`):
 ```bash
 npm run build
 ```
-Standalone embeddable widget (outputs `dist-lib/ebird-county-dashboard.js`):
+Standalone embeddable widget (outputs `dist-lib/ebird-county-dashboard.js`). Builds from the committed `src/data/summary.json`, so run `npm run data` first if the export changed:
 ```bash
 npm run build:lib
 ```
@@ -56,3 +56,15 @@ Typecheck only:
 ```bash
 npm run typecheck
 ```
+
+## :rocket: Release
+Every push to `master` runs `.github/workflows/release.yml`, which typechecks, builds the widget, and publishes a GitHub Release tagged `v0.0.0.<run number>` with `ebird-county-dashboard.js` and `summary.json` attached. To publish new eBird data:
+
+```bash
+npm run data
+git add src/data/summary.json
+git commit -m "chore: update ebird data"
+git push origin master
+```
+
+Consumers pull the newest release from `https://github.com/EvanKirsch/ebird-tracker/releases/latest/download/<file>`.

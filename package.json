@@ -7,7 +7,7 @@
     "data": "tsx scripts/build-data.ts",
     "dev": "vite",
     "build": "npm run data && tsc --noEmit && vite build",
-    "build:lib": "npm run data && LIB=1 vite build --outDir dist-lib",
+    "build:lib": "LIB=1 vite build --outDir dist-lib",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
   },

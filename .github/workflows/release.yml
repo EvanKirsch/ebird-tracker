@@ -1,0 +1,36 @@
+name: Build and Release Widget
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run typecheck
+
+      # Builds from the committed src/data/summary.json; the eBird export zip is never in CI.
+      - run: npm run build:lib
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v0.0.0.${{ github.run_number }}
+          name: ebird-dashboard-0.0.0.${{ github.run_number }}
+          files: |
+            dist-lib/ebird-county-dashboard.js
+            src/data/summary.json
