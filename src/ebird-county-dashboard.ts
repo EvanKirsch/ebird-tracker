@@ -13,6 +13,7 @@ type Topo = Topology<{ counties: GeometryCollection<Props>; states: GeometryColl
 const topo = usAtlas as unknown as Topo;
 const W = 975;
 const H = 610;
+const MAX_ZOOM = 12;
 
 /** Species-count bins: [min species, color, label]. */
 const BINS: [number, string, string][] = [
@@ -45,11 +46,16 @@ h3 { margin:0 0 10px; font-size:15px; }
 .bar > i { display:block; height:100%; background:var(--accent); }
 .big.bar { height:14px; margin:4px 0 16px; }
 .map { position:relative; background:#fff; border:1px solid #e3e3dc; border-radius:10px; padding:8px; }
-svg { width:100%; height:auto; display:block; }
-path.c { stroke:#fff; stroke-width:.25; }
-path.c:hover { stroke:#000; stroke-width:1; }
-path.st { fill:none; stroke:#7b857c; stroke-width:.7; pointer-events:none; }
-path.hl { fill:none; stroke:#d9480f; stroke-width:2; pointer-events:none; }
+svg { width:100%; height:auto; display:block; user-select:none; --k:1; }
+svg.zoomed { cursor:grab; touch-action:none; } svg.drag { cursor:grabbing; }
+path.c { stroke:#fff; stroke-width:calc(.25px / var(--k)); }
+path.c:hover { stroke:#000; stroke-width:calc(1px / var(--k)); }
+path.st { fill:none; stroke:#7b857c; stroke-width:calc(.7px / var(--k)); pointer-events:none; }
+path.hl { fill:none; stroke:#d9480f; stroke-width:calc(2px / var(--k)); pointer-events:none; }
+.zoom { position:absolute; top:12px; right:12px; display:flex; flex-direction:column; gap:4px; z-index:1; }
+.zoom button { width:30px; height:30px; padding:0; border:1px solid #dcdcd4; border-radius:6px; background:#fff; color:#1d2b1f; font:16px/1 system-ui, sans-serif; cursor:pointer; }
+.zoom button:hover:not(:disabled) { background:#f1f8ee; }
+.zoom button:disabled { opacity:.4; cursor:default; }
 .legend { display:flex; gap:12px; flex-wrap:wrap; font-size:12px; margin-top:6px; }
 .legend i { display:inline-block; width:12px; height:12px; border-radius:2px; vertical-align:-2px; margin-right:4px; }
 .tip { position:absolute; pointer-events:none; background:#1d2b1f; color:#fff; padding:6px 8px; border-radius:6px; font-size:12px; white-space:nowrap; display:none; z-index:2; }
@@ -84,6 +90,8 @@ export class EbirdCountyDashboard extends HTMLElement {
   #data?: Summary;
   #sort: { key: keyof StateRow | "pct"; dir: 1 | -1 } = { key: "pct", dir: -1 };
   #selected?: string;
+  /** Map zoom/pan, in viewBox units: translate(x y) scale(k). Survives re-renders. */
+  #view = { k: 1, x: 0, y: 0 };
   #root = this.attachShadow({ mode: "open" });
 
   set data(d: Summary | undefined) { this.#data = d; this.#render(); }
@@ -170,10 +178,17 @@ export class EbirdCountyDashboard extends HTMLElement {
   </div>
   <div class="map">
     <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Map of US counties birded">
-      <g>${countyPaths}</g>
-      <path class="st" d="${stateMesh}"/><path class="st" d="${nationMesh}"/>
-      ${highlight ? `<path class="hl" d="${highlight}"/>` : ""}
+      <g class="vp">
+        <g>${countyPaths}</g>
+        <path class="st" d="${stateMesh}"/><path class="st" d="${nationMesh}"/>
+        ${highlight ? `<path class="hl" d="${highlight}"/>` : ""}
+      </g>
     </svg>
+    <div class="zoom">
+      <button data-zoom="in" title="Zoom in" aria-label="Zoom in">+</button>
+      <button data-zoom="out" title="Zoom out" aria-label="Zoom out">−</button>
+      <button data-zoom="reset" title="Reset zoom" aria-label="Reset zoom">⟲</button>
+    </div>
     <div class="legend"><span><i style="background:${UNVISITED}"></i>not yet</span>${[...BINS].reverse()
       .map(([, c, l]) => `<span><i style="background:${c}"></i>${l} species</span>`).join("")}</div>
     <div class="tip"></div>
@@ -228,6 +243,76 @@ export class EbirdCountyDashboard extends HTMLElement {
     });
   }
 
+  /** Set zoom/pan, clamped so the map always fills the viewport, and apply it to the DOM. */
+  #setView(k: number, x: number, y: number) {
+    k = Math.min(MAX_ZOOM, Math.max(1, k));
+    if (k < 1.001) k = 1;
+    this.#view = {
+      k,
+      x: Math.min(0, Math.max(W - W * k, x)),
+      y: Math.min(0, Math.max(H - H * k, y)),
+    };
+    this.#applyView();
+  }
+
+  /** Zoom by factor `f`, keeping viewBox point (cx, cy) fixed on screen. */
+  #zoomAt(f: number, cx: number, cy: number) {
+    const { k, x, y } = this.#view;
+    const nk = Math.min(MAX_ZOOM, Math.max(1, k * f));
+    const r = nk / k;
+    this.#setView(nk, cx - (cx - x) * r, cy - (cy - y) * r);
+  }
+
+  #applyView() {
+    const svg = this.#root.querySelector("svg");
+    if (!svg) return;
+    const { k, x, y } = this.#view;
+    svg.querySelector(".vp")!.setAttribute("transform", `translate(${x} ${y}) scale(${k})`);
+    svg.style.setProperty("--k", String(k));
+    svg.classList.toggle("zoomed", k > 1);
+    this.#root.querySelectorAll<HTMLButtonElement>(".zoom button").forEach((b) => {
+      b.disabled = b.dataset.zoom === "in" ? k >= MAX_ZOOM : k <= 1;
+    });
+  }
+
+  #wireZoom(svg: SVGSVGElement, tip: HTMLDivElement) {
+    // Client (screen) coords -> viewBox coords.
+    const toSvg = (cx: number, cy: number): [number, number] => {
+      const r = svg.getBoundingClientRect();
+      return [((cx - r.left) * W) / r.width, ((cy - r.top) * H) / r.height];
+    };
+
+    this.#root.querySelectorAll<HTMLButtonElement>(".zoom button").forEach((b) =>
+      b.addEventListener("click", () => {
+        if (b.dataset.zoom === "reset") this.#setView(1, 0, 0);
+        else this.#zoomAt(b.dataset.zoom === "in" ? 2 : 0.5, W / 2, H / 2);
+      }),
+    );
+
+    // Drag to pan while zoomed in.
+    let last: [number, number] | undefined;
+    svg.addEventListener("pointerdown", (e) => {
+      if (e.button !== 0 || !e.isPrimary || this.#view.k <= 1) return;
+      last = toSvg(e.clientX, e.clientY);
+      svg.setPointerCapture(e.pointerId);
+      svg.classList.add("drag");
+    });
+    svg.addEventListener("pointermove", (e) => {
+      if (!last || !e.isPrimary) return;
+      const p = toSvg(e.clientX, e.clientY);
+      const { k, x, y } = this.#view;
+      this.#setView(k, x + p[0] - last[0], y + p[1] - last[1]);
+      last = p;
+      tip.style.display = "none";
+    });
+    const end = () => {
+      last = undefined;
+      svg.classList.remove("drag");
+    };
+    svg.addEventListener("pointerup", end);
+    svg.addEventListener("pointercancel", end);
+  }
+
   #wire(all: CountyFeature[]) {
     const root = this.#root;
     const d = this.#data!;
@@ -251,6 +336,8 @@ export class EbirdCountyDashboard extends HTMLElement {
       tip.style.top = `${e.clientY - r.top + 12}px`;
     });
     svg.addEventListener("mouseleave", () => (tip.style.display = "none"));
+    this.#wireZoom(svg, tip);
+    this.#applyView();
 
     root.querySelectorAll<HTMLElement>("th[data-sort]").forEach((th) =>
       th.addEventListener("click", () => {
