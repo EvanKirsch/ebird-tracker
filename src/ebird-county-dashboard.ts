@@ -29,6 +29,18 @@ const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`)
 const pct = (n: number, d: number) => (d ? (100 * n) / d : 0);
 const fmtPct = (n: number, d: number) => `${pct(n, d).toFixed(1)}%`;
 
+/** Google Maps search URL for a county; us-atlas names omit "County"/"Parish"/"city". */
+const mapsUrl = (fips: string, name: string) => {
+  const st = fips.slice(0, 2);
+  const code = Number(fips.slice(2));
+  const suffix =
+    st === "02" || st === "11" ? "" :
+    code >= 510 ? (/ city$/i.test(name) ? "" : " city") :
+    st === "22" ? " Parish" : " County";
+  const q = `${name}${suffix}, ${STATE_FIPS[st]?.abbr ?? ""}`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+};
+
 interface StateRow { fips: string; abbr: string; name: string; total: number; visited: number }
 
 const STYLE = `
@@ -47,8 +59,8 @@ h3 { margin:0 0 10px; font-size:15px; }
 .big.bar { height:14px; margin:4px 0 16px; }
 .map { position:relative; background:#fff; border:1px solid #e3e3dc; border-radius:10px; padding:8px; }
 svg { width:100%; height:auto; display:block; user-select:none; --k:1; }
-svg.zoomed { cursor:grab; touch-action:none; } svg.drag { cursor:grabbing; }
-path.c { stroke:#fff; stroke-width:calc(.25px / var(--k)); }
+svg.zoomed { cursor:grab; touch-action:none; } svg.drag, svg.drag path.c { cursor:grabbing; }
+path.c { stroke:#fff; stroke-width:calc(.25px / var(--k)); cursor:pointer; }
 path.c:hover { stroke:#000; stroke-width:calc(1px / var(--k)); }
 path.st { fill:none; stroke:#7b857c; stroke-width:calc(.7px / var(--k)); pointer-events:none; }
 path.hl { fill:none; stroke:#d9480f; stroke-width:calc(2px / var(--k)); pointer-events:none; }
@@ -336,6 +348,16 @@ export class EbirdCountyDashboard extends HTMLElement {
       tip.style.top = `${e.clientY - r.top + 12}px`;
     });
     svg.addEventListener("mouseleave", () => (tip.style.display = "none"));
+    // Click a county to open it in Google Maps; ignore clicks that ended a drag-pan.
+    // Record the county at pointerdown: when zoomed, #wireZoom's pointer capture
+    // retargets the click to the <svg>, so e.target no longer names the county.
+    let down: { id: string | null; x: number; y: number } | undefined;
+    svg.addEventListener("pointerdown", (e) =>
+      (down = { id: (e.target as Element).getAttribute?.("data-id"), x: e.clientX, y: e.clientY }));
+    svg.addEventListener("click", (e) => {
+      if (!down?.id || Math.hypot(e.clientX - down.x, e.clientY - down.y) > 4) return;
+      window.open(mapsUrl(down.id, names.get(down.id) ?? down.id), "_blank", "noopener");
+    });
     this.#wireZoom(svg, tip);
     this.#applyView();
 

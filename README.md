@@ -9,7 +9,7 @@ The goal covers all 50 states + DC: 3,142 county-equivalents, including Alaska b
 ### Dashboard
 - **Progress** : Counties birded vs. total, with a progress bar
 - **KPIs** : Percent complete, counties to go, states + DC with at least one county, states fully completed
-- **Map** : Every US county, shaded by species count (1–9, 10–24, 25–49, 50+). Hover a county for species, checklists, and first visit date
+- **Map** : Every US county, shaded by species count (1–9, 10–24, 25–49, 50+). Hover a county for species, checklists, and first visit date. Click a county to open it in Google Maps
 - **Zoom** : +/−/reset buttons on the map; drag to pan while zoomed in
 - **By State** : Sortable table of birded / total / percent per state. Click a row to outline that state on the map
 - **New Counties per Year** : Bar chart by year of first visit
