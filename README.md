@@ -9,7 +9,7 @@ The goal covers all 50 states + DC: 3,142 county-equivalents, including Alaska b
 ### Dashboard
 - **Progress** : Counties birded vs. total, with a progress bar
 - **KPIs** : Percent complete, counties to go, states + DC with at least one county, states fully completed
-- **Map** : Every US county, shaded by species count (1–9, 10–24, 25–49, 50+). Hover a county for species, checklists, and first/last visit dates
+- **Map** : Every US county, shaded by species count (1–9, 10–24, 25–49, 50+). Hover a county for species, checklists, and first visit date
 - **Zoom** : +/−/reset buttons on the map; drag to pan while zoomed in
 - **By State** : Sortable table of birded / total / percent per state. Click a row to outline that state on the map
 - **New Counties per Year** : Bar chart by year of first visit
@@ -21,7 +21,7 @@ The goal covers all 50 states + DC: 3,142 county-equivalents, including Alaska b
 - **name** : County name as eBird spells it
 - **species** : Distinct full species (spuhs, slashes, and hybrids excluded)
 - **checklists** : Distinct checklists submitted in the county
-- **firstDate / lastDate** : First and most recent visit
+- **firstDate** : First visit
 
 eBird county names are matched to Census FIPS codes by name within each state. Independent cities that share a name with a county (e.g. `St. Louis City` vs. `St. Louis`) resolve to the city's FIPS (county code 510+). Any name that can't be matched is printed by the script and shown as a warning under the dashboard. The raw export zip is gitignored; only the per-county summary is kept.
 

@@ -5,7 +5,6 @@ export interface CountyStat {
   species: number;
   checklists: number;
   firstDate: string; // YYYY-MM-DD
-  lastDate: string;
 }
 
 export interface Summary {

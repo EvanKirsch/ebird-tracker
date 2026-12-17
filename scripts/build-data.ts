@@ -95,7 +95,7 @@ const rows = readCsv(zipPath);
 const geo = loadGeoCounties();
 const abbrToFips = new Map(Object.entries(STATE_FIPS).map(([f, s]) => [s.abbr, f]));
 
-interface Acc { name: string; species: Set<string>; checklists: Set<string>; first: string; last: string }
+interface Acc { name: string; species: Set<string>; checklists: Set<string>; first: string }
 const acc = new Map<string, Acc>();
 const unmatched = new Map<string, number>();
 let minDate = "9999", maxDate = "0000";
@@ -115,18 +115,17 @@ for (const r of rows) {
     continue;
   }
   let a = acc.get(fips);
-  if (!a) acc.set(fips, (a = { name: county!, species: new Set(), checklists: new Set(), first: date, last: date }));
+  if (!a) acc.set(fips, (a = { name: county!, species: new Set(), checklists: new Set(), first: date }));
   // Count only full species (skip "sp.", slashes, hybrids) for species totals.
   const sci = r["Scientific Name"] ?? "";
   if (!/ sp\.|\/| x |\(/.test(sci)) a.species.add(sci);
   a.checklists.add(r["Submission ID"]);
   if (date < a.first) a.first = date;
-  if (date > a.last) a.last = date;
 }
 
 const counties: Record<string, CountyStat> = {};
 for (const [fips, a] of [...acc].sort(([x], [y]) => x.localeCompare(y))) {
-  counties[fips] = { name: a.name, species: a.species.size, checklists: a.checklists.size, firstDate: a.first, lastDate: a.last };
+  counties[fips] = { name: a.name, species: a.species.size, checklists: a.checklists.size, firstDate: a.first };
 }
 
 const summary: Summary = {

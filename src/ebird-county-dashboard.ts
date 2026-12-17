@@ -327,7 +327,7 @@ export class EbirdCountyDashboard extends HTMLElement {
       const c = d.counties[id];
       const st = STATE_FIPS[id.slice(0, 2)]?.abbr;
       tip.innerHTML = c
-        ? `<b>${esc(c.name)}, ${st}</b><br>${c.species} species · ${c.checklists} checklist${c.checklists === 1 ? "" : "s"}<br>first ${c.firstDate} · last ${c.lastDate}`
+        ? `<b>${esc(c.name)}, ${st}</b><br>${c.species} species · ${c.checklists} checklist${c.checklists === 1 ? "" : "s"}<br>first visit ${c.firstDate}`
         : `<b>${esc(names.get(id) ?? id)}, ${st}</b><br>not yet birded`;
       const r = map.getBoundingClientRect();
       tip.style.display = "block";
