@@ -59,7 +59,7 @@ npm run typecheck
 ```
 
 ## :rocket: Release
-Every push to `master` runs `.github/workflows/release.yml`, which typechecks, builds the widget, and publishes a GitHub Release tagged `v0.0.0.<run number>` with `ebird-county-dashboard.js` and `summary.json` attached. To publish new eBird data:
+Every push to `master` runs `.github/workflows/release.yml`, which typechecks, builds the widget, and publishes `@evankirsch/ebird-dashboard@0.1.<run number>` to GitHub Packages and a GitHub Release tagged `v0.1.<run number>` with `ebird-county-dashboard.js` and `summary.json` attached. To publish new eBird data:
 
 ```bash
 npm run data
@@ -68,4 +68,4 @@ git commit -m "chore: update ebird data"
 git push origin master
 ```
 
-Consumers pull the newest release from `https://github.com/EvanKirsch/ebird-tracker/releases/latest/download/<file>`.
+Consumers install the widget with `npm install @evankirsch/ebird-dashboard` (with `@evankirsch:registry=https://npm.pkg.github.com` in their `.npmrc`) and import it for its side effect. They fetch the data at runtime from `https://raw.githubusercontent.com/EvanKirsch/ebird-tracker/master/src/data/summary.json`, which is CORS-enabled. Release asset URLs are not.

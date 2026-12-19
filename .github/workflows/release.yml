@@ -10,6 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      packages: write
 
     steps:
       - uses: actions/checkout@v4
@@ -18,6 +19,8 @@ jobs:
         with:
           node-version: '22'
           cache: npm
+          registry-url: https://npm.pkg.github.com
+          scope: '@evankirsch'
 
       - run: npm ci
 
@@ -26,11 +29,17 @@ jobs:
       # Builds from the committed src/data/summary.json; the eBird export zip is never in CI.
       - run: npm run build:lib
 
+      - run: npm version 0.1.${{ github.run_number }} --no-git-tag-version
+
+      - run: npm publish
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Create Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v0.0.0.${{ github.run_number }}
-          name: ebird-dashboard-0.0.0.${{ github.run_number }}
+          tag_name: v0.1.${{ github.run_number }}
+          name: ebird-dashboard-0.1.${{ github.run_number }}
           files: |
             dist-lib/ebird-county-dashboard.js
             src/data/summary.json

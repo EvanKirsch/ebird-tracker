@@ -1,8 +1,18 @@
 {
-  "name": "ebird-dashboard",
+  "name": "@evankirsch/ebird-dashboard",
   "version": "0.1.0",
-  "private": true,
   "type": "module",
+  "main": "./dist-lib/ebird-county-dashboard.js",
+  "exports": {
+    ".": "./dist-lib/ebird-county-dashboard.js"
+  },
+  "files": [
+    "dist-lib"
+  ],
+  "repository": "github:EvanKirsch/ebird-tracker",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "scripts": {
     "data": "tsx scripts/build-data.ts",
     "dev": "vite",
@@ -11,11 +21,6 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
   },
-  "dependencies": {
-    "d3-geo": "^3.1.2",
-    "topojson-client": "^3.1.0",
-    "us-atlas": "^3.0.1"
-  },
   "devDependencies": {
     "@types/d3-geo": "^3.1.1",
     "@types/geojson": "^7946.0.16",
@@ -23,10 +28,13 @@
     "@types/papaparse": "^5.5.2",
     "@types/topojson-client": "^3.1.5",
     "@types/topojson-specification": "^1.0.5",
+    "d3-geo": "^3.1.2",
     "fflate": "^0.8.4",
     "papaparse": "^5.7.1",
+    "topojson-client": "^3.1.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
+    "us-atlas": "^3.0.1",
     "vite": "^8.4.2"
   }
 }
